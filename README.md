@@ -1,4 +1,7 @@
-![Food Innovation Intelligence](a_hyper_realistic_modern_infographic_style_banner.png)
+
+![Food Innovation Intelligence](cover.png)
+
+
 # Food Innovation Intelligence
 
 ### From Food Data to Product Innovation
